@@ -16,6 +16,12 @@
 
 以上时长为分、秒。帧率为24fps。第一幕使用灰模预演，后续使用机位设计。全片顺接多出1560帧，集中在第一幕第2至8场。751镜中含4个黑场。后续680镜中，45镜有对应格，48镜待补参考格，584镜待补格，3镜为黑场。镜头表记录制作进度，成片时长待定。
 
+## 昂热头部高模 v001
+
+[下载 Blender 工程、审阅图和训练素材](https://github.com/cnxxxw/Longzu/releases/tag/19e-v001) · [形态键与六视图验收](docs/head-model.md) · [8轮实验](examples/head19/experiments.csv)
+
+高模含615834个三角面。强拟合 A 平均夹角10.69°，默认分区拟合 B 为14.14°。两版均未达到5°以下，风格待审。下载模型包后解压，打开 `index.html` 对照原画和灰模。
+
 ## 跑一遍
 
 Python 3.9 或更高版本，核心工具只用标准库。开发和测试无需登录外部服务。
@@ -25,6 +31,7 @@ git clone https://github.com/cnxxxw/Longzu.git
 cd Longzu
 python3 pipeline.py examples/demo -o build/demo
 python3 pipeline.py examples/film -o build/film
+python3 tools/normal_gate.py
 python3 -m unittest discover -s tests
 ```
 
