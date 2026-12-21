@@ -21,8 +21,8 @@
 Python 3.9 或更高版本，核心工具只用标准库。开发和测试无需登录外部服务。
 
 ```sh
-git clone https://github.com/cnxxxw/-.git wings
-cd wings
+git clone https://github.com/cnxxxw/Longzu.git
+cd Longzu
 python3 pipeline.py examples/demo -o build/demo
 python3 pipeline.py examples/film -o build/film
 python3 -m unittest discover -s tests
