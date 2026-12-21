@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>镜头与声音 · 制作总览</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:3vw clamp(16px,5vw,88px);max-width:1500px;background:#13191d;color:#ecede5;font:15px/1.6 system-ui,sans-serif}
+header,nav,.stats{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header{justify-content:space-between;border-bottom:1px solid #475358;padding-bottom:13px}
+header,b,.hot{color:#ebba7b}header{letter-spacing:.12em;font-size:13px}h1{font:500 clamp(32px,4vw,54px) serif;margin:34px 0 8px}
+.stats{margin:30px 0 34px;display:grid;grid-template-columns:repeat(4,1fr)}
+.stats div{border-left:2px solid #556565;padding-left:14px}
+span,p,small,th{color:#a8b7bb}strong{display:block;font:500 clamp(17px,2.6vw,35px) monospace;margin-top:8px}
+nav{margin-top:25px}button,input,select{font:inherit;border:1px solid #475358;border-radius:4px;padding:7px 13px;background:#1c252b;color:inherit;max-width:100%}
+button{cursor:pointer}button.active,button:hover{background:#ebba7b;color:#13191d}input{margin-left:auto;width:220px}
+section{overflow:auto;max-height:63vh;border-top:1px solid #475358}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:12px 16px 12px 4px;border-bottom:1px solid #2a363b}
+th{position:sticky;top:0;background:#202a2e;font-weight:400}tr:hover{background:#1c252b}
+td button{padding:2px 10px}td:first-child{color:#f4d4a5}footer{margin-top:18px}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr;gap:18px}input{margin:0;flex:1;min-width:130px}body{font-size:14px}nav{gap:6px}button{padding:6px 10px}}
+</style>
+<header>PRODUCTION &nbsp; / &nbsp; 24 FPS <span>wangxinxin</span></header>
+<h1>镜头与声音</h1>
+<span id="counts"></span>
+<div class="stats" id="stats"></div>
+<nav><button data-tab="scenes">分场</button><button data-tab="shots">逐镜</button><button data-tab="cues">声音</button>
+<input type="search" id="q" aria-label="搜索编号" placeholder="搜索编号">
+<select id="filter" aria-label="筛选"></select></nav>
+<p id="note"></p>
+<section><table><thead id="head"></thead><tbody id="rows"></tbody></table></section>
+<footer><small>从第 0 帧计，出点不含。点击场号下钻到逐镜，点击镜号查看起止机位。顺接时长仅供预演对照。</small></footer>
+<script id="payload" type="application/json">__DATA__</script>
+<script>
+const d = JSON.parse(document.querySelector('#payload').textContent);
+const el = id => document.getElementById(id);
+function tc(f){
+  return [Math.floor(f/86400), Math.floor(f/1440)%60, Math.floor(f/24)%60, f%24]
+    .map(v=>String(v).padStart(2,'0')).join(':')
+}
+function delta(f){return (f>0?'+':f<0?'−':'')+tc(Math.abs(f))}
+el('counts').textContent = [d.scenes.length+' 场', d.shots.length+' 镜',d.cues.length+' 段声音'].join('    /    ');
+for(const [label,val] of [['计划时长',tc(d.plan)],['顺接时长',tc(d.joined)],['时长差',delta(d.joined-d.plan)],['顺接总帧数',d.joined]]){
+  const box=document.createElement('div'), num=document.createElement('strong');
+  box.textContent=label; num.textContent=val;box.append(num);el('stats').append(box)
+}
+const states={preview:'预演',black:'黑场',matched:'对应格',reference:'参考格待补',missing:'待补格',score:'配乐',source:'场内音乐',silence:'留白'};
+const headers={scenes:'场号 布景 镜数 计划入点 顺接入点 计划时长 顺接时长 本场差值',shots:'镜号 分镜 顺接入点 顺接出点 帧数 焦距/mm 传感器/mm',cues:'段号 类别 计划入点 计划出点 顺接入点估算 顺接出点估算'};
+let tab='scenes';
+function render(){
+  const query=el('q').value.toUpperCase().trim(),filter=el('filter').value;
+  el('head').replaceChildren(); el('rows').replaceChildren();
+  const header=document.createElement('tr'); el('head').append(header);
+  for(const label of headers[tab].split(' ')){
+    const h=document.createElement('th'); h.textContent=label; header.append(h)
+  }
+  let count=0;
+  for(const r of d[tab]){
+    const kind=r.board||r.kind;
+    const id=r.shot||r.scene||r.cue;
+    if(!(id+' '+(r.sets||'')).includes(query)|| (filter && (kind?kind!==filter:r.delta===0)))continue;
+    count++;
+    const cells=tab==='scenes'?[id,r.sets,r.shots,tc(r.plan_in),tc(r.join_in),tc(r.plan_out-r.plan_in),tc(r.join_out-r.join_in),delta(r.delta)]:
+      tab==='shots'?[id,states[kind],tc(r.join_in),tc(r.join_out),r.frames,r.lens_mm||'—',r.sensor_mm||'—']:
+      [id,states[kind],tc(r.plan_in),tc(r.plan_out),tc(r.join_in),tc(r.join_out)];
+    const tr=el('rows').insertRow();
+    cells.forEach((v,i)=>{
+      const td=tr.insertCell();
+      if(i===0 && (tab==='scenes'||(tab==='shots' && kind!=='black'))){
+        const button=document.createElement('button');button.textContent=v;td.append(button);
+        button.onclick=()=>{
+          if(tab==='scenes')return switchTo('shots',id+'-');
+          if(tr.nextElementSibling?.className==='detail'){tr.nextElementSibling.remove();return}
+          const line=document.createElement('tr');line.className='detail';tr.after(line);
+          const info=line.insertCell();info.colSpan=cells.length;
+          info.textContent='机位 (m)   '+r.cam_from+' → '+r.cam_to+'　　视点 (m)   '+r.look_from+' → '+r.look_to;
+        }
+      }else td.textContent=v;
+      if(i===7 && r.delta)td.className='hot'
+    })
+  }
+  el('note').textContent='共 '+count+' 条　'+(tab==='cues'?'各端点按场内时长比例换算，剪辑后按动作复核。':tab==='shots'?'XYZ 使用布景局部坐标，单位为米。':'差值按单场计算。');
+  document.querySelector('section').scrollTo(0,0)
+}
+function switchTo(key,q=''){
+  tab=key;el('q').value=q;
+  document.querySelectorAll('[data-tab]').forEach(btn=>btn.classList.toggle('active',btn.dataset.tab===key));
+  const select=el('filter'); select.replaceChildren(new Option('全部',''));
+  if(key==='scenes')select.add(new Option('时长有差异','delta'));
+  else for(const kind of new Set(d[key].map(r=>r.kind||r.board)))select.add(new Option(states[kind],kind));
+  render()
+}
+document.querySelectorAll('[data-tab]').forEach(btn=>btn.onclick=()=>switchTo(btn.dataset.tab));
+el('q').oninput=render; el('filter').onchange=render;switchTo('scenes')
+</script>
+</html>

@@ -1,0 +1,5 @@
+scene,shot,frames,board,lens_mm,sensor_mm,cam_from,cam_to,look_from,look_to
+01-01,01-01-SH010,24,black,,,,,,
+01-01,01-01-SH020,72,matched,40,36,1 -4 1.6,1 -3 1.6,0 0 1,0 0 1
+01-01,01-01-SH030,48,missing,85,36,0 -2 1,0 -2 1,0 0 1,0 0 1
+01-02,01-02-SH010,72,reference,32,36,1 -5 2,0 -5 2,0 0 1,0 0 1

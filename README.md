@@ -1,0 +1,47 @@
+# 龙族前传 · 哀悼之翼
+
+独立动画制作流程记录　/　wangxinxin　/　[MIT](LICENSE)
+
+从改编、线稿分镜、三渲二美术到灰模预演、声音和剪辑，按同一个场号和镜号交接。这里保留了全片的技术排期，能直接查到一镜从哪一帧开始、用了什么焦距、改时长后声音落在哪里。
+
+[制作手册](docs/workflow.md) · [离线总览](examples/film/index.html) · [数据与 Blender](docs/tools.md) · [交接模板](templates) · [试镜记录](docs/review.md)
+
+## 直接看
+
+下载仓库后，用浏览器打开 `examples/film/index.html`，无需联网。点场号进入逐镜，点镜号看相机和视点。声音页保留原计划和预演估算。GitHub 文件页仅显示源码，可下载单个 HTML 后打开。
+
+| 范围 | 场 | 镜 | 计划 | 灰模与机位顺接 |
+|---|---:|---:|---:|---:|
+| 第一幕 | 8 | 71 | 05:13 | 06:18 |
+| 第2至9章 | 39 | 680 | 49:47 | 49:47 |
+| 全片 | 47 | 751 | 55:00 | 56:05 |
+
+以上时长为分、秒。帧率为24fps。第一幕使用灰模预演，后续使用机位设计。全片顺接多出1560帧，集中在第一幕第2至8场。751镜中含4个黑场。后续680镜中，45镜有对应格，48镜待补参考格，584镜待补格，3镜为黑场。镜头表记录制作进度，成片时长待定。
+
+## 跑一遍
+
+Python 3.9 或更高版本，核心工具只用标准库。开发和测试无需登录外部服务。
+
+```sh
+git clone https://github.com/cnxxxw/-.git wings
+cd wings
+python3 pipeline.py examples/demo -o build/demo
+python3 pipeline.py examples/film -o build/film
+python3 -m unittest discover -s tests
+```
+
+打开 `build/film/index.html`。同目录的 `scenes.csv`、`shots.csv`、`cues.csv` 分别交给制片、镜头、声音。用自己的片子试时，复制 [四镜示例](examples/demo) 到新目录，替换三张输入表，再运行同一命令。输出目录单独指定，同名输出会覆盖。
+
+## 从一镜开始
+
+- [场次和时长](examples/film/scenes.csv)　47场、16个布景编号。按场看差值，找出需要重剪的段落。
+- [镜头与机位](examples/film/shots.csv)　747个有效机位，另有4个黑场。坐标沿用各布景工作空间。
+- [配乐与留白](examples/film/cues.csv)　19段配乐、3段场内音乐、11段留白。音乐计划合计17分57秒。
+- [预演工具](tools/cameras.py)　按场生成 Blender 相机、切点和首尾关键帧，另起进程复开检查。
+- [角色检查](tools/asset_check.py)　盘点网格、骨架和形态键，对照共享身体的拓扑和局部坐标。
+
+## 公开范围
+
+仓库内发布的流程文档、脚本、表格模板与技术样例统一采用 [MIT](LICENSE)，署名 wangxinxin。项目为独立制作记录。原著、剧本正文、角色原画、模型、音视频及第三方权重未收录。复用时请自备有权使用的素材。
+
+贡献时提供镜号、复现命令、预期结果和实际结果。涉及素材的错误可用几何体和示例表复现。提交前检查文件列表、路径、授权和凭据。
