@@ -6,7 +6,7 @@
 
 ## 直接看
 
-[7分30秒灰模视频](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Previs-0730.mp4) · [镜头组发行附件](https://github.com/cnxxxw/Longzu/releases/tag/camera-previs-v001) · [接拍要求](docs/camera/制作要求.md)
+[7分30秒灰模视频](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Previs-0730.mp4) · [镜头组发行附件](https://github.com/cnxxxw/Longzu/releases/tag/camera-previs-v001) · [接拍要求](docs/camera/制作要求.md) · [02-03彩色试片](docs/camera/02-03_彩色试片.md)
 
 查角色、服装、化妆和道具，下载仓库后打开 `docs/gallery/index.html`。点图看大图，也能从道具或场次反查人物和镜头。
 
@@ -18,7 +18,7 @@
 | 第2至9章 | 39 | 680 | 49:47 | 49:47 |
 | 全片 | 47 | 751 | 55:00 | 56:05 |
 
-以上时长为分、秒。帧率为24fps。第一幕和02-01《汉堡港》已有连续灰模，合计7分30秒。02-02起保留机位设计。全片顺接多出1560帧，集中在第一幕第2至8场。751镜中含4个黑场。后续680镜中，45镜有对应格，48镜待补参考格，584镜待补格，3镜为黑场。镜头表记录制作进度，成片时长待定。
+以上时长为分、秒。帧率为24fps。第一幕至03-02已有灰模，13场157镜，合计12分40秒，待审。发行页视频到02-01为止，长7分30秒。03-03起保留机位设计。全片顺接多出1560帧，集中在第一幕第2至8场。751镜中含4个黑场。后续680镜中，45镜有对应格，48镜待补参考格，584镜待补格，3镜为黑场。镜头表记录制作进度，成片时长待定。
 
 ## 角色头部制作与研发
 

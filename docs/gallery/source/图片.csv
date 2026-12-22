@@ -47,8 +47,10 @@ look:15,look-15-v004,grid,服务器_soap19/inputs/cast14front/15.png|服务器_s
 look:16,look-16-art,one,服务器_soap19/inputs/cast14front/16.png,原画正面,原画,造型依据
 look:16,look-16-v004,grid,服务器_soap19/inputs/cast14front/16.png|服务器_soap19/lod17/out/16/H0.png|服务器_soap19/lod17/out/16/H1.png|服务器_soap19/lod17/out/16/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
 look:17,look-17-art,one,服务器_soap19/inputs/cast14front/17.png,原画正面,原画,造型依据
-look:17,look-17-new1,one,17-v007/17-v007-color.png,原画与v007上色,17-v007,待审
-look:17,look-17-new2,one,17-v007/17-v007-angles.png,v006、v007八角度对照,17-v007,待审
+look:17,look-17-film1,one,成片-02-03-v001/样片/试片-v7/SH040_41.png,02-03-SH040彩色试片,头-17-v002,待审
+look:17,look-17-film2,one,成片-02-03-v001/样片/试片-v7/SH030_60.png,02-03-SH030彩色试片,头-17-v002,待审
+look:17,look-17-new1,one,17-v007/17-v007-color.png,原画与v007上色,17-v007,旧版，待审
+look:17,look-17-new2,one,17-v007/17-v007-angles.png,v006、v007八角度对照,17-v007,旧版，待审
 look:17,look-17-v004,grid,服务器_soap19/inputs/cast14front/17.png|服务器_soap19/lod17/out/17/H0.png|服务器_soap19/lod17/out/17/H1.png|服务器_soap19/lod17/out/17/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
 look:18,look-18-art,one,服务器_soap19/inputs/cast14front/18.png,原画正面,原画,造型依据
 look:18,look-18-v004,grid,服务器_soap19/inputs/cast14front/18.png|服务器_soap19/lod17/out/18/H0.png|服务器_soap19/lod17/out/18/H1.png|服务器_soap19/lod17/out/18/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
@@ -79,8 +81,10 @@ look:40D,look-40d-v004,grid,服务器_soap19/inputs/cast14front/40D.png|服务�
 look:40E,look-40e-art,one,服务器_soap19/inputs/cast14front/40E.png,原画正面,原画,造型依据
 look:40E,look-40e-v004,grid,服务器_soap19/inputs/cast14front/40E.png|服务器_soap19/lod17/out/40E/H0.png|服务器_soap19/lod17/out/40E/H1.png|服务器_soap19/lod17/out/40E/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
 look:19,look-19-art,one,服务器_soap19/inputs/ang19/front.png,原画正面（灰度）,原画,造型依据
-look:19,look-19-new1,one,19E-v008/19E-v008-preview.png,原画、v007、v008三角度对照,19E-v008,待审
-look:19,look-19-new2,one,19E-v008/19E-v008-face.png,五官放大,19E-v008,待审
+look:19,look-19-film1,one,成片-02-03-v001/样片/试片-v7/SH070_80.png,02-03-SH070彩色试片,头-19E第四轮,待审
+look:19,look-19-film2,one,成片-02-03-v001/样片/试片-v7/SH130_88.png,02-03-SH130彩色试片，低头,头-19E第四轮,待审
+look:19,look-19-new1,one,19E-v008/19E-v008-preview.png,原画、v007、v008三角度对照,19E-v008,旧版，待审
+look:19,look-19-new2,one,19E-v008/19E-v008-face.png,五官放大,19E-v008,旧版，待审
 crowd:30,crowd-30,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/01_港口群演/30_接应与力工_v001.png,灰模,群演v001,待审
 crowd:31,crowd-31,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/01_港口群演/31_船员与抬箱水手_v001.png,灰模,群演v001,待审
 crowd:32,crowd-32,one,GitHub发布/解压-灰模工程/角色/群演与器物/02_后续/01_群演/32_医护与摄影师_v001.png,灰模,群演v001,待审
@@ -166,6 +170,8 @@ set:SET01,set-01-10,one,GitHub发布/解压-SET01-16/场景组/01_校长办公�
 set:SET01,set-01-11,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/11_离场视线.png,离场视线,天井书房v014,待审
 set:SET01,set-01-12,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/12_从北廊看南门.png,从北廊看南门,天井书房v014,待审
 set:SET01,set-01-13,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/13_回看出门路线.png,回看出门路线,天井书房v014,待审
+set:SET01,set-01-film1,one,成片-02-03-v001/样片/试片-v7/SH020_99.png,02-03-SH020彩色试片，双人,02-03合成v7,待审
+set:SET01,set-01-film2,one,成片-02-03-v001/样片/试片-v7/SH110_3.png,02-03-SH110彩色试片，茶具,02-03合成v7,待审
 set:SET02,set-02-a,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/A_窗边的考台.png,窗边的考台,场景发布包,待审
 set:SET02,set-02-b,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/B_双皿与过道.png,双皿与过道,场景发布包,待审
 set:SET02,set-02-c,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/C_左皿划痕.png,左皿划痕,场景发布包,待审
