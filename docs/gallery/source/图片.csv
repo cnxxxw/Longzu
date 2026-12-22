@@ -1,15 +1,18 @@
 ﻿归属,图号,处理,来源,说明,版本,状态
 look:01,look-01-art,one,服务器_soap19/inputs/cast14front/01.png,原画正面,原画,造型依据
+look:01,look-01-views,one,设计-角色-v001/图鉴/01-多视图.png,头部和全身四个角度，正面头是原画,设计-角色-v001,设计稿，待审
 look:01,look-01-new1,one,01-v004/01-color.png,原画与v004上色,01-v004,待审
 look:01,look-01-new2,one,01-v004/01-preview.png,原画、v003、v004三角度对照,01-v004,待审
 look:01,look-01-new3,one,01-v004/01-eight-angles.png,v004白模八角度,01-v004,待审
 look:01,look-01-v004,grid,服务器_soap19/inputs/cast14front/01.png|服务器_soap19/lod17/out/01/H0.png|服务器_soap19/lod17/out/01/H1.png|服务器_soap19/lod17/out/01/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
 look:02,look-02-art,one,服务器_soap19/inputs/cast14front/02.png,原画正面,原画,造型依据
+look:02,look-02-views,one,设计-角色-v001/图鉴/02-多视图.png,头部和全身四个角度，正面头是原画,设计-角色-v001,设计稿，待审
 look:02,look-02-new1,one,02-v003/02-color.png,原画与v003上色,02-v003,待审
 look:02,look-02-new2,one,02-v003/02-preview.png,原画、v002、v003三角度对照,02-v003,待审
 look:02,look-02-new3,one,02-v003/02-turntable-sheet.png,v003白模八角度,02-v003,待审
 look:02,look-02-v004,grid,服务器_soap19/inputs/cast14front/02.png|服务器_soap19/lod17/out/02/H0.png|服务器_soap19/lod17/out/02/H1.png|服务器_soap19/lod17/out/02/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
 look:03,look-03-art,one,服务器_soap19/inputs/cast14front/03.png,原画正面,原画,造型依据
+look:03,look-03-views,one,设计-角色-v001/图鉴/03-多视图.png,头部和全身四个角度，正面头是原画,设计-角色-v001,设计稿，待审
 look:03,look-03-new1,one,03-v004/03-v004-color.png,原画、v003、v004正面与五官,03-v004,待审
 look:03,look-03-v004,grid,服务器_soap19/inputs/cast14front/03.png|服务器_soap19/lod17/out/03/H0.png|服务器_soap19/lod17/out/03/H1.png|服务器_soap19/lod17/out/03/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
 look:04-14,look-04-14-art,one,服务器_soap19/inputs/cast14front/04-14.png,原画正面,原画,造型依据
@@ -36,6 +39,7 @@ look:11,look-11-v004,grid,服务器_soap19/inputs/cast14front/11.png|服务器_s
 look:12,look-12-art,one,服务器_soap19/inputs/cast14front/12.png,原画正面,原画,造型依据
 look:12,look-12-v004,grid,服务器_soap19/inputs/cast14front/12.png|服务器_soap19/lod17/out/12/H0.png|服务器_soap19/lod17/out/12/H1.png|服务器_soap19/lod17/out/12/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
 look:13,look-13-art,one,服务器_soap19/inputs/cast14front/13.png,原画正面,原画,造型依据
+look:13,look-13-views,one,设计-角色-v001/图鉴/13-多视图.png,头部和全身四个角度，正面头是原画,设计-角色-v001,设计稿，待审
 look:13,look-13-new1,one,13-v003/13-color.png,原画与v003上色,13-v003,待审
 look:13,look-13-new2,one,13-v003/13-preview.png,原画、v002、v003三角度对照,13-v003,待审
 look:13,look-13-new3,one,13-v003/13-turntable-sheet.png,v003白模八角度,13-v003,待审
