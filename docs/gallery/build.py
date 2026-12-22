@@ -142,9 +142,10 @@ def build():
     for kind, xs in (("look", looks), ("crowd", crowds), ("prop", props), ("set", sets)):
         for x in xs:
             x["img"] = owns.pop(f"{kind}:{x['id']}", [])
-    if owns:
-        raise ValueError("图片.csv 归属有误 " + ",".join(owns))
 
+    lights = read(SRC / "打光色值.csv")
+    if {r["场号"] for r in lights} != set(by_scene) or not {r["镜号"] for r in lights} <= set(shots):
+        raise ValueError("打光色值.csv 场号或镜号有误")
     scenes = [{"id": r["场号"], "ch": r["章节"], "sets": split(r["布景"]), "place": r["场地"], "st": r["进度"],
                "chk": r["场内核对"], "row": r["_n"], "n": len(by_scene[r["场号"]])} for r in progress]
     for s in scenes:    # 单场灰模预览，有文件才给入口
@@ -152,6 +153,12 @@ def build():
             s["mp4"] = 1
             if HEAD_NOTE in s["chk"]:
                 s["mn"] = HEAD_NOTE
+        s["img"] = owns.pop("scene:" + s["id"], [])
+        s["lit"] = [[r["镜号"], r["时间"], r["主光方向"], r["其余光线"],
+                     [[n, r[n]] for n in ("受光最亮", "暗部", "最暗", "天空或环境")] + [x.split(":") for x in r["主色"].split()],
+                     r["色值来源"], r["状态"]] for r in lights if r["场号"] == s["id"]]
+    if owns:
+        raise ValueError("图片.csv 归属有误 " + ",".join(owns))
     if any(int(r["镜数"]) != len(by_scene[r["场号"]]) for r in progress):
         raise ValueError("47场灰模进度与镜头表镜数不一致")
 

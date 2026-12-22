@@ -33,6 +33,14 @@ class TestGallery(unittest.TestCase):
         for x in self.data["props"] + self.data["sets"] + self.data["conflicts"]:
             self.assertTrue(x["src"], x["id"])
 
+    def test_every_scene_has_lighting(self):
+        for s in self.data["scenes"]:
+            self.assertTrue(s["lit"], s["id"])
+            for row in s["lit"]:
+                self.assertTrue(all(row[1:4]) and row[5] and row[6], row[0])
+                self.assertGreaterEqual(len(row[4]), 8, row[0])
+                self.assertTrue(all(re.fullmatch(r"#[0-9A-F]{6}", c) for _, c in row[4]), row[0])
+
     def test_references(self):
         d = self.data
         ids = {k + ":" + x["id"] for k, n in (("look", "looks"), ("crowd", "crowds"), ("prop", "props"),

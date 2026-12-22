@@ -15,7 +15,7 @@ for (const x of D.crowds) add("crowd", x, {type:"role", title:x.name, code:x.id,
 for (const x of D.props) add("prop", x, {type:"prop", title:x.name, code:x.id, sub:x.cat, img:x.img});
 for (const x of D.items) add("item", x, {type:{"服装":"cloth","化妆发型":"makeup","道具":"prop"}[x.cat], title:x.name, code:"", sub:x.part, img:[]});
 for (const x of D.sets) add("set", x, {type:"set", title:x.name, code:x.id, sub:x.st, img:x.img});
-for (const x of D.scenes) add("scene", x, {type:"scene", title:x.place, code:x.id, sub:x.ch + "，" + x.n + "镜", img:[]});
+for (const x of D.scenes) add("scene", x, {type:"scene", title:x.place, code:x.id, sub:x.ch + "，" + x.n + "镜", img:x.img});
 for (const x of D.shots) add("shot", x, {type:"shot", title:x.act, code:x.id, sub:x.chk, img:[]});
 const person = id => E.has("look:" + id) ? "look:" + id : "crowd:" + id;
 const nm = key => { const e = E.get(key); return e.kind === "look" || e.kind === "crowd" ? e.code + " " + e.title : e.title; };
@@ -39,7 +39,7 @@ for (const e of E.values()) {
 }
 for (const e of E.values()) {
   if (e.kind === "item") e.img = e.x.users.flatMap(u => E.get(person(u)).img.slice(0, 1).map(i => [i[0], u + " " + E.get(person(u)).title]));
-  if (e.kind === "scene" || e.kind === "shot") e.img = e.x.sets.flatMap(s => E.get("set:" + s).img.slice(0, 2).map(i => [i[0], "本场布景参考，不是镜头画面。" + i[1]]));
+  if (e.kind === "scene" || e.kind === "shot") e.img = (e.kind === "scene" ? e.x.img : []).concat(e.x.sets.flatMap(s => E.get("set:" + s).img.slice(0, 2).map(i => [i[0], "本场布景参考，不是镜头画面。" + i[1]])));
 }
 const bad = {}; for (const c of D.conflicts) for (const r of c.refs) (bad[r] ??= []).push(c);
 /* own 是自身文字，far 是关联对象的名字 */
@@ -48,7 +48,7 @@ for (const e of E.values()) {
   if (x.rows) own.push(...x.rows.filter(r => r[5]).map(r => (r[1] === "痣与雀斑" ? "" : r[1] + " ") + r[2]));
   if (e.kind === "prop") own.push(x.note);
   if (e.kind === "set") own.push(x.space, x.props);
-  if (e.kind === "scene") own.push(x.chk);
+  if (e.kind === "scene") own.push(x.chk, ...x.lit.flatMap(l => [l[1], l[2], l[3]]));
   if (e.kind === "shot") own.push(x.size, x.move, x.st);
   e.head = norm(e.code + " " + e.title); e.own = norm(own.join(" "));
   const far = [...e.adj].filter(a => !/^(item|shot):/.test(a) && !(e.kind === "item" && a.startsWith("prop:")));
@@ -179,6 +179,7 @@ function body(e) {
     h += group(e, sc.length > 1 || sc[0]?.sets.length > 1 ? "多布景场次按整场统计，未逐镜拆分。" : "");
   } else if (e.kind === "scene") {
     h += `<p class="mute">第${+x.id.slice(0, 2)}章《${esc(x.ch)}》，${x.n}镜，${esc(x.st)}</p><p>${esc(x.chk)}</p><p class="mute">来源　docs/camera/47场灰模进度.csv 第${x.row}行</p>${clip(x.id) ? film(clip(x.id), "", "整场预览，无声，站位含推断，待审。" + clipNote(x.id)) : ""}<p>布景　${x.sets.map(s => ref("set:" + s)).join("　")}</p>${group(e, "")}`;
+    h += `<h4>打光与色值</h4>${x.lit.map(([id, tm, key, rest, cs, src, st]) => `<p>${ref("shot:" + id)}　${esc(tm)}，<b>${esc(st)}</b><br>主光　${esc(key)}<br>其余　${esc(rest)}</p><div class="sw">${cs.map(([n, c]) => `<span><i style="background:${esc(c)}"></i>${esc(n)}<br>${esc(c)}</span>`).join("")}</div><p class="mute">${esc(src)}</p>`).join("")}`;
     h += `<h4>镜头　${x.n}</h4>${D.shots.filter(s => s.sc === x.id).map(s => row(E.get("shot:" + s.id))).join("")}`;
   } else {
     h += `<p>${esc(x.chk)}</p><dl><dt>场次</dt><dd>${ref("scene:" + x.sc)} ${esc(E.get("scene:" + x.sc).title)}</dd><dt>布景</dt><dd>${x.sets.map(s => ref("set:" + s)).join("　")}</dd><dt>入点</dt><dd>${x.tc}，${x.len}帧</dd><dt>镜头</dt><dd>${esc([x.size, x.lens && x.lens + "mm", x.move].filter(Boolean).join("，"))}</dd><dt>进度</dt><dd>${esc(x.st)}</dd><dt>线稿</dt><dd>${esc(x.board)}</dd><dt>来源</dt><dd>docs/camera/751镜接续表.csv 第${x.row}行</dd></dl>`;
