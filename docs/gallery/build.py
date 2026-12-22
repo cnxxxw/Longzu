@@ -59,7 +59,7 @@ def build():
         shots[sid] = {
             "id": sid, "sc": r["场号"], "sets": split(r["布景"]), "act": r["动作或焦点"],
             "chk": r["衔接检查"], "size": r["设计景别"], "lens": r["设计焦距mm"], "move": r["设计运镜"],
-            "tc": r["顺接入点"], "len": int(r["镜长帧"]), "st": r["进度"], "board": r["线稿"],
+            "tc": r["顺接入点"], "at": int(r["场内起帧"] or 0), "len": int(r["镜长帧"]), "st": r["进度"], "board": r["线稿"],
             "row": r["_n"], "ev": defaultdict(list), "props": []}
 
     # 造型与群演
@@ -146,6 +146,9 @@ def build():
 
     scenes = [{"id": r["场号"], "ch": r["章节"], "sets": split(r["布景"]), "place": r["场地"], "st": r["进度"],
                "chk": r["场内核对"], "row": r["_n"], "n": len(by_scene[r["场号"]])} for r in progress]
+    for s in scenes:    # 单场灰模预览，有文件才给入口
+        if (CAM / "preview" / (s["id"] + ".mp4")).exists():
+            s["mp4"] = 1
     if any(int(r["镜数"]) != len(by_scene[r["场号"]]) for r in progress):
         raise ValueError("47场灰模进度与镜头表镜数不一致")
 

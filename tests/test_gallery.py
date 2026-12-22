@@ -57,6 +57,12 @@ class TestGallery(unittest.TestCase):
                 self.assertFalse(b"EXIF" in blob[:64] or b"XMP " in blob[-4096:], p.name)
         self.assertLess(total, 40e6)
 
+    def test_previews(self):
+        files = {p.stem: p for p in (ROOT / "docs/camera/preview").glob("*.mp4")}
+        self.assertEqual({s["id"] for s in self.data["scenes"] if s.get("mp4")}, set(files))
+        for p in files.values():
+            self.assertLess(p.stat().st_size, 10e6, p.name)
+
     def test_offline_and_private(self):
         for p in HOME.rglob("*"):
             if p.suffix in {".html", ".js", ".csv", ".md", ".py"}:
