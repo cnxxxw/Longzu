@@ -179,7 +179,7 @@ function body(e) {
     h += group(e, sc.length > 1 || sc[0]?.sets.length > 1 ? "多布景场次按整场统计，未逐镜拆分。" : "");
   } else if (e.kind === "scene") {
     h += `<p class="mute">第${+x.id.slice(0, 2)}章《${esc(x.ch)}》，${x.n}镜，${esc(x.st)}</p><p>${esc(x.chk)}</p><p class="mute">来源　docs/camera/47场灰模进度.csv 第${x.row}行</p>${clip(x.id) ? film(clip(x.id), "", "整场预览，无声，站位含推断，待审。" + clipNote(x.id)) : ""}<p>布景　${x.sets.map(s => ref("set:" + s)).join("　")}</p>${group(e, "")}`;
-    h += `<h4>打光与色值</h4>${x.lit.map(([id, tm, key, rest, cs, src, st]) => `<p>${ref("shot:" + id)}　${esc(tm)}，<b>${esc(st)}</b><br>主光　${esc(key)}<br>其余　${esc(rest)}</p><div class="sw">${cs.map(([n, c]) => `<span><i style="background:${esc(c)}"></i>${esc(n)}<br>${esc(c)}</span>`).join("")}</div><p class="mute">${esc(src)}</p>`).join("")}`;
+    h += `<h4>打光与色值</h4>${x.lit.map(([id, tm, key, rest, cs, src, st, lamp]) => `<p>${ref("shot:" + id)}　${esc(tm)}，<b>${esc(st)}</b><br>主光　${esc(key)}<br>其余　${esc(rest)}</p><div class="sw">${cs.map(([n, c]) => `<span><i style="background:${esc(c)}"></i>${esc(n)}<br>${esc(c)}</span>`).join("")}</div><p class="mute">灯位依据　${esc(lamp)}<br>色值来源　${esc(src)}</p>`).join("")}`;
     h += `<h4>镜头　${x.n}</h4>${D.shots.filter(s => s.sc === x.id).map(s => row(E.get("shot:" + s.id))).join("")}`;
   } else {
     h += `<p>${esc(x.chk)}</p><dl><dt>场次</dt><dd>${ref("scene:" + x.sc)} ${esc(E.get("scene:" + x.sc).title)}</dd><dt>布景</dt><dd>${x.sets.map(s => ref("set:" + s)).join("　")}</dd><dt>入点</dt><dd>${x.tc}，${x.len}帧</dd><dt>镜头</dt><dd>${esc([x.size, x.lens && x.lens + "mm", x.move].filter(Boolean).join("，"))}</dd><dt>进度</dt><dd>${esc(x.st)}</dd><dt>线稿</dt><dd>${esc(x.board)}</dd><dt>来源</dt><dd>docs/camera/751镜接续表.csv 第${x.row}行</dd></dl>`;

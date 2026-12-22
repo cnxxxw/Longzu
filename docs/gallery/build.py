@@ -156,7 +156,7 @@ def build():
         s["img"] = owns.pop("scene:" + s["id"], [])
         s["lit"] = [[r["镜号"], r["时间"], r["主光方向"], r["其余光线"],
                      [[n, r[n]] for n in ("受光最亮", "暗部", "最暗", "天空或环境")] + [x.split(":") for x in r["主色"].split()],
-                     r["色值来源"], r["状态"]] for r in lights if r["场号"] == s["id"]]
+                     r["色值来源"], r["状态"], r["灯位依据"]] for r in lights if r["场号"] == s["id"]]
     if owns:
         raise ValueError("图片.csv 归属有误 " + ",".join(owns))
     if any(int(r["镜数"]) != len(by_scene[r["场号"]]) for r in progress):

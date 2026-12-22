@@ -37,7 +37,7 @@ class TestGallery(unittest.TestCase):
         for s in self.data["scenes"]:
             self.assertTrue(s["lit"], s["id"])
             for row in s["lit"]:
-                self.assertTrue(all(row[1:4]) and row[5] and row[6], row[0])
+                self.assertTrue(all(row[1:4]) and row[5] and row[6] and row[7], row[0])
                 self.assertGreaterEqual(len(row[4]), 8, row[0])
                 self.assertTrue(all(re.fullmatch(r"#[0-9A-F]{6}", c) for _, c in row[4]), row[0])
 
