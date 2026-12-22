@@ -2,7 +2,7 @@
 
 从改编、线稿分镜、三渲二美术到灰模预演、声音和剪辑，按同一个场号和镜号交接。这里保留了全片的技术排期，能直接查到一镜从哪一帧开始、用了什么焦距、改时长后声音落在哪里。
 
-[制作手册](docs/workflow.md) · [离线总览](examples/film/index.html) · [数据与 Blender](docs/tools.md) · [交接模板](templates) · [试镜记录](docs/review.md)
+[续作清单](docs/next-steps.md) · [制作手册](docs/workflow.md) · [离线总览](examples/film/index.html) · [数据与 Blender](docs/tools.md) · [交接模板](templates) · [试镜记录](docs/review.md)
 
 ## 直接看
 
