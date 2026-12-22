@@ -9,3 +9,28 @@
 3. [重点动作和声音](重点动作与声音落帧.csv)同时列出55分钟计划和56分05秒顺接时码。后者已计入第一幕的65秒差额。
 
 保留原始版本号。预演人物身高、动作、环境声和对白均待审，复用素材时一并保留声音署名。
+
+## 审片和下载
+
+[发行页](https://github.com/cnxxxw/Longzu/releases/tag/camera-previs-v001) · [附件 SHA-256](SHA256SUMS.txt) · [工程复开记录](工程复开检查.json)
+
+| 下载 | 大小 | 内容 |
+|---|---:|---|
+| [连续灰模](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Previs-0730.mp4) | 247.7 MB | 07:30 · 9场87镜，含开场黑场。从《下午茶》看到《汉堡港》 |
+| [灰模工程](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Previs-Blender.zip) | 386.6 MB | 48个 Blender 工程、既有分镜、机位、字幕、离线审片页及复开记录 |
+| [开场](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Opening-0037.mp4) | 29.7 MB | 00:37 · 01-01 v004，黑幕起声到明非挠头 |
+| [第一幕](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Act1-0618.mp4) | 332.1 MB | 06:18 · 01-01至01-08 v003，含开场 |
+| [汉堡港](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Port-0112.mp4) | 147.0 MB | 01:12 · 02-01 v001，16镜，末镜接下层栈桥 |
+| [动作试验](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Tests.zip) | 261.5 MB | 另2个 Blender 工程、端杯及倒茶试验、鞋尖触瓶对照、台历和迟疑表演参考 |
+| [全片节奏参考](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-RoughCut-Boards-5605.mp4) | 436.1 MB | 56:05 · 06:18后使用线稿和场景图占位。汉堡港请单看灰模 |
+| [分层底声与试听](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Ambience.zip) | 315.1 MB | 23种空间、46条分层循环、试听页、声音时码与原 WAV 校验值 |
+| [顺接灰模底声](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-RoomTone-5605.flac) | 483.2 MB | 56:05 · 对齐当前剪辑，第9072帧进入《交易》 |
+| [正片计划底声](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-RoomTone-5500.flac) | 474.8 MB | 55:00 · 对齐分场时码 v002，第7512帧进入《交易》 |
+| [制作要求](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Camera-Requirements.md) | 6.4 kB | 可下载的文字版，引用表格链接指向仓库 |
+| [声音来源与署名](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Credits.txt) | 4.4 kB | 含暂用音乐、音效和许可说明 |
+
+### 交接说明
+
+- 主包中的《阅读入口》列出离线审片页所需的 MP4 放置位置。工程包和动作试验包可解压到同一目录。第一幕使用 SET01 v013，接拍用 SET06。其余布景按场景组的版本表领取。
+- 50份工程用 Blender 5.3.1 分别复开，核对媒体和链接库。开场、第一幕、汉堡港抽查首中末机位。控制点和来源记录供定位，未验收全部碰撞、拓扑和角色表情。
+- 两条完整环境轨从0帧起，按剪辑版本选一条。下载后分别命名为 `环境底声_顺接灰模_5605.flac` 和 `环境底声_正片计划_5500.flac`，放入分层底声包的 `镜头组/环境底声_v001/` 目录，即可从说明页访问。分层和整轨均以无损 FLAC 提供。76条音频已解码核对，采样与原 WAV 一致。
