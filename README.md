@@ -2,11 +2,13 @@
 
 从改编、线稿分镜、三渲二美术到灰模预演、声音和剪辑，按同一个场号和镜号交接。这里保留了全片的技术排期，能直接查到一镜从哪一帧开始、用了什么焦距、改时长后声音落在哪里。
 
-[灰模与制作要求](docs/camera/) · [续作清单](docs/next-steps.md) · [制作手册](docs/workflow.md) · [离线总览](examples/film/index.html) · [数据与 Blender](docs/tools.md) · [交接模板](templates) · [试镜记录](docs/review.md)
+[灰模与制作要求](docs/camera/) · [服化道图鉴](docs/gallery/) · [续作清单](docs/next-steps.md) · [制作手册](docs/workflow.md) · [离线总览](examples/film/index.html) · [数据与 Blender](docs/tools.md) · [交接模板](templates) · [试镜记录](docs/review.md)
 
 ## 直接看
 
 [7分30秒灰模视频](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Previs-0730.mp4) · [镜头组发行附件](https://github.com/cnxxxw/Longzu/releases/tag/camera-previs-v001) · [接拍要求](docs/camera/制作要求.md)
+
+查角色、服装、化妆和道具，下载仓库后打开 `docs/gallery/index.html`。点图看大图，也能从道具或场次反查人物和镜头。
 
 下载仓库后，用浏览器打开 `examples/film/index.html`，无需联网。点场号进入逐镜，点镜号看相机和视点。声音页保留原计划和预演估算。GitHub 文件页仅显示源码，可下载单个 HTML 后打开。
 

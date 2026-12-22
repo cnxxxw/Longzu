@@ -1,0 +1,275 @@
+﻿归属,图号,处理,来源,说明,版本,状态
+look:01,look-01-art,one,服务器_soap19/inputs/cast14front/01.png,原画正面,原画,造型依据
+look:01,look-01-new1,one,01-v004/01-color.png,原画与v004上色,01-v004,待审
+look:01,look-01-new2,one,01-v004/01-preview.png,原画、v003、v004三角度对照,01-v004,待审
+look:01,look-01-new3,one,01-v004/01-eight-angles.png,v004白模八角度,01-v004,待审
+look:01,look-01-v004,grid,服务器_soap19/inputs/cast14front/01.png|服务器_soap19/lod17/out/01/H0.png|服务器_soap19/lod17/out/01/H1.png|服务器_soap19/lod17/out/01/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:02,look-02-art,one,服务器_soap19/inputs/cast14front/02.png,原画正面,原画,造型依据
+look:02,look-02-new1,one,02-v003/02-color.png,原画与v003上色,02-v003,待审
+look:02,look-02-new2,one,02-v003/02-preview.png,原画、v002、v003三角度对照,02-v003,待审
+look:02,look-02-new3,one,02-v003/02-turntable-sheet.png,v003白模八角度,02-v003,待审
+look:02,look-02-v004,grid,服务器_soap19/inputs/cast14front/02.png|服务器_soap19/lod17/out/02/H0.png|服务器_soap19/lod17/out/02/H1.png|服务器_soap19/lod17/out/02/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:03,look-03-art,one,服务器_soap19/inputs/cast14front/03.png,原画正面,原画,造型依据
+look:03,look-03-new1,one,03-v004/03-v004-color.png,原画、v003、v004正面与五官,03-v004,待审
+look:03,look-03-v004,grid,服务器_soap19/inputs/cast14front/03.png|服务器_soap19/lod17/out/03/H0.png|服务器_soap19/lod17/out/03/H1.png|服务器_soap19/lod17/out/03/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:04-14,look-04-14-art,one,服务器_soap19/inputs/cast14front/04-14.png,原画正面,原画,造型依据
+look:04-14,look-04-14-v004,grid,服务器_soap19/inputs/cast14front/04-14.png|服务器_soap19/lod17/out/04-14/H0.png|服务器_soap19/lod17/out/04-14/H1.png|服务器_soap19/lod17/out/04-14/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:04-21,look-04-21-art,one,服务器_soap19/inputs/cast14front/04-21.png,原画正面,原画,造型依据
+look:04-21,look-04-21-new1,one,04-21-v003/04-21-color.png,原画与v003上色,04-21-v003,待审
+look:04-21,look-04-21-new2,one,04-21-v003/04-21-preview.png,原画、v002、v003三角度对照,04-21-v003,待审
+look:04-21,look-04-21-new3,one,04-21-v003/04-21-face.png,五官放大,04-21-v003,待审
+look:04-21,look-04-21-v004,grid,服务器_soap19/inputs/cast14front/04-21.png|服务器_soap19/lod17/out/04-21/H0.png|服务器_soap19/lod17/out/04-21/H1.png|服务器_soap19/lod17/out/04-21/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:05,look-05-art,one,服务器_soap19/inputs/cast14front/05.png,原画正面,原画,造型依据
+look:05,look-05-v004,grid,服务器_soap19/inputs/cast14front/05.png|服务器_soap19/lod17/out/05/H0.png|服务器_soap19/lod17/out/05/H1.png|服务器_soap19/lod17/out/05/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:06,look-06-art,one,服务器_soap19/inputs/cast14front/06.png,原画正面,原画,造型依据
+look:06,look-06-v004,grid,服务器_soap19/inputs/cast14front/06.png|服务器_soap19/lod17/out/06/H0.png|服务器_soap19/lod17/out/06/H1.png|服务器_soap19/lod17/out/06/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:07,look-07-art,one,服务器_soap19/inputs/cast14front/07.png,原画正面,原画,造型依据
+look:07,look-07-v004,grid,服务器_soap19/inputs/cast14front/07.png|服务器_soap19/lod17/out/07/H0.png|服务器_soap19/lod17/out/07/H1.png|服务器_soap19/lod17/out/07/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:08,look-08-art,one,服务器_soap19/inputs/cast14front/08.png,原画正面,原画,造型依据
+look:08,look-08-v004,grid,服务器_soap19/inputs/cast14front/08.png|服务器_soap19/lod17/out/08/H0.png|服务器_soap19/lod17/out/08/H1.png|服务器_soap19/lod17/out/08/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:09,look-09-art,one,服务器_soap19/inputs/cast14front/09.png,原画正面,原画,造型依据
+look:09,look-09-v004,grid,服务器_soap19/inputs/cast14front/09.png|服务器_soap19/lod17/out/09/H0.png|服务器_soap19/lod17/out/09/H1.png|服务器_soap19/lod17/out/09/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:10,look-10-art,one,服务器_soap19/inputs/cast14front/10.png,原画正面,原画,造型依据
+look:10,look-10-v004,grid,服务器_soap19/inputs/cast14front/10.png|服务器_soap19/lod17/out/10/H0.png|服务器_soap19/lod17/out/10/H1.png|服务器_soap19/lod17/out/10/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:11,look-11-art,one,服务器_soap19/inputs/cast14front/11.png,原画正面,原画,造型依据
+look:11,look-11-v004,grid,服务器_soap19/inputs/cast14front/11.png|服务器_soap19/lod17/out/11/H0.png|服务器_soap19/lod17/out/11/H1.png|服务器_soap19/lod17/out/11/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:12,look-12-art,one,服务器_soap19/inputs/cast14front/12.png,原画正面,原画,造型依据
+look:12,look-12-v004,grid,服务器_soap19/inputs/cast14front/12.png|服务器_soap19/lod17/out/12/H0.png|服务器_soap19/lod17/out/12/H1.png|服务器_soap19/lod17/out/12/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:13,look-13-art,one,服务器_soap19/inputs/cast14front/13.png,原画正面,原画,造型依据
+look:13,look-13-new1,one,13-v003/13-color.png,原画与v003上色,13-v003,待审
+look:13,look-13-new2,one,13-v003/13-preview.png,原画、v002、v003三角度对照,13-v003,待审
+look:13,look-13-new3,one,13-v003/13-turntable-sheet.png,v003白模八角度,13-v003,待审
+look:13,look-13-v004,grid,服务器_soap19/inputs/cast14front/13.png|服务器_soap19/lod17/out/13/H0.png|服务器_soap19/lod17/out/13/H1.png|服务器_soap19/lod17/out/13/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:14,look-14-art,one,服务器_soap19/inputs/cast14front/14.png,原画正面,原画,造型依据
+look:14,look-14-v004,grid,服务器_soap19/inputs/cast14front/14.png|服务器_soap19/lod17/out/14/H0.png|服务器_soap19/lod17/out/14/H1.png|服务器_soap19/lod17/out/14/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:15,look-15-art,one,服务器_soap19/inputs/cast14front/15.png,原画正面,原画,造型依据
+look:15,look-15-v004,grid,服务器_soap19/inputs/cast14front/15.png|服务器_soap19/lod17/out/15/H0.png|服务器_soap19/lod17/out/15/H1.png|服务器_soap19/lod17/out/15/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:16,look-16-art,one,服务器_soap19/inputs/cast14front/16.png,原画正面,原画,造型依据
+look:16,look-16-v004,grid,服务器_soap19/inputs/cast14front/16.png|服务器_soap19/lod17/out/16/H0.png|服务器_soap19/lod17/out/16/H1.png|服务器_soap19/lod17/out/16/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:17,look-17-art,one,服务器_soap19/inputs/cast14front/17.png,原画正面,原画,造型依据
+look:17,look-17-new1,one,17-v007/17-v007-color.png,原画与v007上色,17-v007,待审
+look:17,look-17-new2,one,17-v007/17-v007-angles.png,v006、v007八角度对照,17-v007,待审
+look:17,look-17-v004,grid,服务器_soap19/inputs/cast14front/17.png|服务器_soap19/lod17/out/17/H0.png|服务器_soap19/lod17/out/17/H1.png|服务器_soap19/lod17/out/17/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:18,look-18-art,one,服务器_soap19/inputs/cast14front/18.png,原画正面,原画,造型依据
+look:18,look-18-v004,grid,服务器_soap19/inputs/cast14front/18.png|服务器_soap19/lod17/out/18/H0.png|服务器_soap19/lod17/out/18/H1.png|服务器_soap19/lod17/out/18/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:20,look-20-art,one,服务器_soap19/inputs/cast14front/20.png,原画正面,原画,造型依据
+look:20,look-20-v004,grid,服务器_soap19/inputs/cast14front/20.png|服务器_soap19/lod17/out/20/H0.png|服务器_soap19/lod17/out/20/H1.png|服务器_soap19/lod17/out/20/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:21,look-21-art,one,服务器_soap19/inputs/cast14front/21.png,原画正面,原画,造型依据
+look:21,look-21-v004,grid,服务器_soap19/inputs/cast14front/21.png|服务器_soap19/lod17/out/21/H0.png|服务器_soap19/lod17/out/21/H1.png|服务器_soap19/lod17/out/21/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:22,look-22-art,one,服务器_soap19/inputs/cast14front/22.png,原画正面,原画,造型依据
+look:22,look-22-v004,grid,服务器_soap19/inputs/cast14front/22.png|服务器_soap19/lod17/out/22/H0.png|服务器_soap19/lod17/out/22/H1.png|服务器_soap19/lod17/out/22/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:23,look-23-art,one,服务器_soap19/inputs/cast14front/23.png,原画正面,原画,造型依据
+look:23,look-23-v004,grid,服务器_soap19/inputs/cast14front/23.png|服务器_soap19/lod17/out/23/H0.png|服务器_soap19/lod17/out/23/H1.png|服务器_soap19/lod17/out/23/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:24,look-24-art,one,服务器_soap19/inputs/cast14front/24.png,原画正面,原画,造型依据
+look:24,look-24-v004,grid,服务器_soap19/inputs/cast14front/24.png|服务器_soap19/lod17/out/24/H0.png|服务器_soap19/lod17/out/24/H1.png|服务器_soap19/lod17/out/24/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:25,look-25-art,one,服务器_soap19/inputs/cast14front/25.png,原画正面,原画,造型依据
+look:25,look-25-v004,grid,服务器_soap19/inputs/cast14front/25.png|服务器_soap19/lod17/out/25/H0.png|服务器_soap19/lod17/out/25/H1.png|服务器_soap19/lod17/out/25/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:26,look-26-art,one,服务器_soap19/inputs/cast14front/26.png,原画正面,原画,造型依据
+look:26,look-26-v004,grid,服务器_soap19/inputs/cast14front/26.png|服务器_soap19/lod17/out/26/H0.png|服务器_soap19/lod17/out/26/H1.png|服务器_soap19/lod17/out/26/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:27,look-27-art,one,服务器_soap19/inputs/cast14front/27.png,原画正面,原画,造型依据
+look:27,look-27-v004,grid,服务器_soap19/inputs/cast14front/27.png|服务器_soap19/lod17/out/27/H0.png|服务器_soap19/lod17/out/27/H1.png|服务器_soap19/lod17/out/27/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:40A,look-40a-art,one,服务器_soap19/inputs/cast14front/40A.png,原画正面,原画,造型依据
+look:40A,look-40a-v004,grid,服务器_soap19/inputs/cast14front/40A.png|服务器_soap19/lod17/out/40A/H0.png|服务器_soap19/lod17/out/40A/H1.png|服务器_soap19/lod17/out/40A/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:40B,look-40b-art,one,服务器_soap19/inputs/cast14front/40B.png,原画正面,原画,造型依据
+look:40B,look-40b-v004,grid,服务器_soap19/inputs/cast14front/40B.png|服务器_soap19/lod17/out/40B/H0.png|服务器_soap19/lod17/out/40B/H1.png|服务器_soap19/lod17/out/40B/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:40C,look-40c-art,one,服务器_soap19/inputs/cast14front/40C.png,原画正面,原画,造型依据
+look:40C,look-40c-v004,grid,服务器_soap19/inputs/cast14front/40C.png|服务器_soap19/lod17/out/40C/H0.png|服务器_soap19/lod17/out/40C/H1.png|服务器_soap19/lod17/out/40C/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:40D,look-40d-art,one,服务器_soap19/inputs/cast14front/40D.png,原画正面,原画,造型依据
+look:40D,look-40d-v004,grid,服务器_soap19/inputs/cast14front/40D.png|服务器_soap19/lod17/out/40D/H0.png|服务器_soap19/lod17/out/40D/H1.png|服务器_soap19/lod17/out/40D/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:40E,look-40e-art,one,服务器_soap19/inputs/cast14front/40E.png,原画正面,原画,造型依据
+look:40E,look-40e-v004,grid,服务器_soap19/inputs/cast14front/40E.png|服务器_soap19/lod17/out/40E/H0.png|服务器_soap19/lod17/out/40E/H1.png|服务器_soap19/lod17/out/40E/H3.png,原画与旧版白模，正面、侧45度、背面,头部白模v004,旧版，待审
+look:19,look-19-art,one,服务器_soap19/inputs/ang19/front.png,原画正面（灰度）,原画,造型依据
+look:19,look-19-new1,one,19E-v008/19E-v008-preview.png,原画、v007、v008三角度对照,19E-v008,待审
+look:19,look-19-new2,one,19E-v008/19E-v008-face.png,五官放大,19E-v008,待审
+crowd:30,crowd-30,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/01_港口群演/30_接应与力工_v001.png,灰模,群演v001,待审
+crowd:31,crowd-31,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/01_港口群演/31_船员与抬箱水手_v001.png,灰模,群演v001,待审
+crowd:32,crowd-32,one,GitHub发布/解压-灰模工程/角色/群演与器物/02_后续/01_群演/32_医护与摄影师_v001.png,灰模,群演v001,待审
+crowd:33,crowd-33,one,GitHub发布/解压-灰模工程/角色/群演与器物/02_后续/01_群演/33_车夫与随从_v001.png,灰模,群演v001,待审
+crowd:34,crowd-34,one,GitHub发布/解压-灰模工程/角色/群演与器物/02_后续/01_群演/34_清廷武官与死侍_v001.png,灰模,群演v001,待审
+crowd:36,crowd-36,one,GitHub发布/解压-灰模工程/角色/群演与器物/02_后续/01_群演/36_保留区枪手与家人_v001.png,灰模,群演v001,待审
+crowd:38,crowd-38,one,GitHub发布/解压-灰模工程/角色/群演与器物/02_后续/01_群演/38_舞会宾客_v001.png,灰模,群演v001,待审
+prop:P01,prop-p01-1,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/02_随身物件/05_夹鼻镜及链.png,连链全貌,灰模v001,待审
+prop:P01,prop-p01-2,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/02_随身物件/04_夹鼻镜.png,镜框,灰模v001,待审
+prop:P02,prop-p02-1,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/02_随身物件/01_茶镜.png,全貌,灰模v001,待审
+prop:P03,prop-p03-1,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/02_随身物件/02_怀表.png,开盖,灰模v001,待审
+prop:P03,prop-p03-2,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/02_随身物件/06_合盖.png,合盖,灰模v001,待审
+prop:P04,prop-p04-1,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/02_随身物件/03_银戒.png,戒面,灰模v001,待审
+prop:P10,prop-p10-1,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/03_手持器物/06_长刀入鞘.png,入鞘,灰模v001,待审
+prop:P10,prop-p10-2,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/03_手持器物/01_手持器物.png,同组器物,灰模v001,待审
+prop:P11,prop-p11-1,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/03_手持器物/02_折刀展开.png,展开,灰模v001,待审
+prop:P11,prop-p11-2,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/03_手持器物/04_折刀半开.png,半开,灰模v001,待审
+prop:P11,prop-p11-3,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/03_手持器物/05_折刀收拢.png,收拢,灰模v001,待审
+prop:P11,prop-p11-4,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/03_手持器物/03_刀背.png,刀背刻字,灰模v001,待审
+prop:P12,prop-p12-1,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/03_手持器物/07_双持.png,一对,灰模v001,待审
+prop:P14,prop-p14-1,"crop:0.05,0.15,0.26,0.37",GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,单件裁切,灰模v001,待审
+prop:P14,prop-letters,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,整组七件,灰模v001,待审
+prop:P15,prop-p15-1,"crop:0.28,0.15,0.48,0.38",GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,单件裁切,灰模v001,待审
+prop:P15,prop-letters,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,整组七件,灰模v001,待审
+prop:P16,prop-p16-1,"crop:0.52,0.13,0.71,0.48",GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,单件裁切,灰模v001,待审
+prop:P16,prop-letters,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,整组七件,灰模v001,待审
+prop:P18,prop-p18-1,"crop:0.74,0.15,0.93,0.5",GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,单件裁切,灰模v001,待审
+prop:P18,prop-letters,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,整组七件,灰模v001,待审
+prop:P20,prop-p20-1,"crop:0.1,0.35,0.36,0.92",GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,单件裁切,灰模v001,待审
+prop:P20,prop-letters,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,整组七件,灰模v001,待审
+prop:P21,prop-p21-1,"crop:0.43,0.58,0.63,0.77",GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,单件裁切,灰模v001,待审
+prop:P21,prop-letters,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,整组七件,灰模v001,待审
+prop:P19,prop-p19-1,"crop:0.74,0.64,0.86,0.74",GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,单件裁切,灰模v001,待审
+prop:P19,prop-letters,one,GitHub发布/解压-灰模工程/角色/群演与器物/01_交易/04_信与钱袋/预览.png,整组七件,灰模v001,待审
+prop:P22,prop-p22-1,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/N_黑檀货箱.png,单件,场景图,待审
+prop:P22,prop-p22-2,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/F_验封开缝.png,验封开缝,场景图,待审
+prop:P22,prop-p22-3,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/E_黑檀箱落桥.png,落桥,场景图,待审
+prop:P23,prop-p23-1,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/O_嵌银莲纹内棺.png,单件,场景图,待审
+prop:P23,prop-p23-2,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/I_开盖见棺.png,开盖,场景图,待审
+prop:P23,prop-p23-3,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/K_残缺的银莲.png,银莲,场景图,待审
+prop:P24,prop-p24-1,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/J_船头抓环.png,抓环位置,场景图,待审
+prop:P25,prop-p25-1,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/M_叠板木艇.png,单件,场景图,待审
+prop:P26,prop-p26-1,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/L_远洋蒸汽船.png,单件,场景图,待审
+prop:P26,prop-p26-2,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/G_白漆船名.png,船名,场景图,待审
+prop:P28,prop-p28-1,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/07_茶与白信封.png,桌面,场景图,待审
+prop:P28,prop-p28-2,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/09_昂热的茶柜.png,茶柜,场景图,待审
+prop:P30,prop-p30-1,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/07_茶与白信封.png,桌面,场景图,待审
+prop:P31,prop-p31-1,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/08_悼亡日.png,台历页,场景图,待审
+prop:P38,prop-p38-1,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/M_氧气钢瓶.png,单件,场景图,待审
+prop:P38,prop-p38-2,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/F_倾倒支点.png,倾倒,场景图,待审
+prop:P39,prop-p39-1,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/N_晶体与培养皿.png,单件,场景图,待审
+prop:P39,prop-p39-2,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/B_双皿与过道.png,双皿,场景图,待审
+prop:P40,prop-p40-1,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/C_双面账单.png,双面,场景图,待审
+prop:P41,prop-p41-1,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/J_九只空盘.png,空盘,场景图,待审
+prop:P41,prop-p41-2,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/D_釉色与餐巾.png,餐巾,场景图,待审
+prop:P42,prop-p42-1,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/L_鎏金酒杯.png,单件,场景图,待审
+prop:P42,prop-p42-2,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/E_金杯与酒痕.png,酒痕,场景图,待审
+prop:P43,prop-p43-1,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/M_金银铁三棺.png,单件,场景图,待审
+prop:P43,prop-p43-2,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/F_晨光下的三棺.png,晨光,场景图,待审
+prop:P44,prop-p44-1,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/K_旅行皮箱.png,单件,场景图,待审
+prop:P48,prop-p48-1,one,渲染/SET08__B_铁盘落地__机位_梁下铁盘.png,落地位置,场景灰模,待审
+prop:P49,prop-p49-1,one,渲染/SET08__A_实验__机位_木梯下端.png,台边飞轮,场景灰模,待审
+prop:P55,prop-p55-1,one,渲染/SET10__A_车辙与积水__机位_炮车.png,炮车,场景灰模,待审
+prop:P59,prop-p59-1,one,渲染/SET09__A_窗前与门廊__机位_茶托.png,桌上黑盒,场景灰模,待审
+prop:P61,prop-p61-1,one,渲染/SET09__B_撤离__机位_茶托.png,茶托茶杯,场景灰模,待审
+prop:P66,prop-p66-1,one,渲染/SET11__A_后车卸货__机位_车队.png,两车,场景灰模,待审
+prop:P69,prop-p69-1,one,渲染/SET16__A_一年后病房__机位_病床与窗.png,病床与窗,场景灰模,待审
+prop:P62,prop-p62-1,one,渲染/SET09__A_窗前与门廊__机位_楼梯口.png,桌后唱机,场景灰模,待审
+prop:P05,look-21-art,one,服务器_soap19/inputs/cast14front/21.png,见21号原画,原画,造型依据
+prop:P07,look-14-art,one,服务器_soap19/inputs/cast14front/14.png,见14号原画,原画,造型依据
+prop:P08,look-20-art,one,服务器_soap19/inputs/cast14front/20.png,见20号原画,原画,造型依据
+prop:P06,look-04-21-art,one,服务器_soap19/inputs/cast14front/04-21.png,见04-21号原画,原画,造型依据
+set:SET01,set-01-01,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/01_天井与书阁.png,天井与书阁,天井书房v014,待审
+set:SET01,set-01-02,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/02_进门仰望.png,进门仰望,天井书房v014,待审
+set:SET01,set-01-03,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/03_一楼会议区.png,一楼会议区,天井书房v014,待审
+set:SET01,set-01-04,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/04_西墙与骨架.png,西墙与骨架,天井书房v014,待审
+set:SET01,set-01-05,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/05_转角木梯.png,转角木梯,天井书房v014,待审
+set:SET01,set-01-06,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/06_顶层下午茶.png,顶层下午茶,天井书房v014,待审
+set:SET01,set-01-07,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/07_茶与白信封.png,茶与白信封,天井书房v014,待审
+set:SET01,set-01-08,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/08_悼亡日.png,悼亡日,天井书房v014,待审
+set:SET01,set-01-09,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/09_昂热的茶柜.png,昂热的茶柜,天井书房v014,待审
+set:SET01,set-01-10,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/10_客座仰视.png,客座仰视,天井书房v014,待审
+set:SET01,set-01-11,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/11_离场视线.png,离场视线,天井书房v014,待审
+set:SET01,set-01-12,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/12_从北廊看南门.png,从北廊看南门,天井书房v014,待审
+set:SET01,set-01-13,one,GitHub发布/解压-SET01-16/场景组/01_校长办公室/13_回看出门路线.png,回看出门路线,天井书房v014,待审
+set:SET02,set-02-a,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/A_窗边的考台.png,窗边的考台,场景发布包,待审
+set:SET02,set-02-b,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/B_双皿与过道.png,双皿与过道,场景发布包,待审
+set:SET02,set-02-c,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/C_左皿划痕.png,左皿划痕,场景发布包,待审
+set:SET02,set-02-d,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/D_右皿晶体.png,右皿晶体,场景发布包,待审
+set:SET02,set-02-e,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/E_瓶脚与过道.png,瓶脚与过道,场景发布包,待审
+set:SET02,set-02-f,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/F_倾倒支点.png,倾倒支点,场景发布包,待审
+set:SET02,set-02-g,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/G_复位与分皿.png,复位与分皿,场景发布包,待审
+set:SET02,set-02-h,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/H_教学岛台.png,教学岛台,场景发布包,待审
+set:SET02,set-02-i,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/I_双人通风柜.png,双人通风柜,场景发布包,待审
+set:SET02,set-02-j,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/J_窗边仪器.png,窗边仪器,场景发布包,待审
+set:SET02,set-02-k,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/K_双人通风柜.png,双人通风柜,场景发布包,待审
+set:SET02,set-02-l,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/L_升降实验凳.png,升降实验凳,场景发布包,待审
+set:SET02,set-02-m,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/M_氧气钢瓶.png,氧气钢瓶,场景发布包,待审
+set:SET02,set-02-n,one,GitHub发布/解压-SET01-16/场景组/02_炼金化学实验室/N_晶体与培养皿.png,晶体与培养皿,场景发布包,待审
+set:SET03,set-03-a,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/A_晚餐过后.png,晚餐过后,场景发布包,待审
+set:SET03,set-03-b,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/B_山水屏与夜窗.png,山水屏与夜窗,场景发布包,待审
+set:SET03,set-03-c,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/C_双面账单.png,双面账单,场景发布包,待审
+set:SET03,set-03-d,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/D_釉色与餐巾.png,釉色与餐巾,场景发布包,待审
+set:SET03,set-03-e,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/E_双人中景.png,双人中景,场景发布包,待审
+set:SET03,set-03-f,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/F_人物近景留位.png,人物近景留位,场景发布包,待审
+set:SET03,set-03-g,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/G_酒店餐厅全景.png,酒店餐厅全景,场景发布包,待审
+set:SET03,set-03-h,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/H_环抱餐椅.png,环抱餐椅,场景发布包,待审
+set:SET03,set-03-i,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/I_层叠水晶灯.png,层叠水晶灯,场景发布包,待审
+set:SET03,set-03-j,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/J_九只空盘.png,九只空盘,场景发布包,待审
+set:SET03,set-03-k,one,GitHub发布/解压-SET01-16/场景组/03_中餐馆/K_玉兰茶盏.png,玉兰茶盏,场景发布包,待审
+set:SET04,set-04-a,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/A_城廓与街巷.png,城廓与街巷,场景发布包,待审
+set:SET04,set-04-b,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/B_南门对望.png,南门对望,场景发布包,待审
+set:SET04,set-04-c,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/C_营地与风旗.png,营地与风旗,场景发布包,待审
+set:SET04,set-04-d,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/D_帐灯与空榻.png,帐灯与空榻,场景发布包,待审
+set:SET04,set-04-e,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/E_金杯与酒痕.png,金杯与酒痕,场景发布包,待审
+set:SET04,set-04-f,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/F_晨光下的三棺.png,晨光下的三棺,场景发布包,待审
+set:SET04,set-04-g,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/G_街巷俯视.png,街巷俯视,场景发布包,待审
+set:SET04,set-04-h,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/H_石板主路.png,石板主路,场景发布包,待审
+set:SET04,set-04-i,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/I_土巷分叉.png,土巷分叉,场景发布包,待审
+set:SET04,set-04-j,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/J_南门双塔.png,南门双塔,场景发布包,待审
+set:SET04,set-04-k,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/K_王帐与绳索.png,王帐与绳索,场景发布包,待审
+set:SET04,set-04-l,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/L_鎏金酒杯.png,鎏金酒杯,场景发布包,待审
+set:SET04,set-04-m,one,GitHub发布/解压-SET01-16/场景组/04_罗马城及城外营帐/M_金银铁三棺.png,金银铁三棺,场景发布包,待审
+set:SET05,set-05-a,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/A_站棚与客车.png,站棚与客车,场景发布包,待审
+set:SET05,set-05-b,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/B_车门与扶手.png,车门与扶手,场景发布包,待审
+set:SET05,set-05-c,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/C_踏板起雾.png,踏板起雾,场景发布包,待审
+set:SET05,set-05-d,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/D_迎车视线.png,迎车视线,场景发布包,待审
+set:SET05,set-05-e,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/E_对轨蒸汽机车.png,对轨蒸汽机车,场景发布包,待审
+set:SET05,set-05-f,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/F_站棚全景.png,站棚全景,场景发布包,待审
+set:SET05,set-05-g,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/G_长途客车.png,长途客车,场景发布包,待审
+set:SET05,set-05-h,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/H_双跨拱架.png,双跨拱架,场景发布包,待审
+set:SET05,set-05-i,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/I_双面站钟.png,双面站钟,场景发布包,待审
+set:SET05,set-05-j,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/J_煤气吊灯.png,煤气吊灯,场景发布包,待审
+set:SET05,set-05-k,one,GitHub发布/解压-SET01-16/场景组/05_火车站月台/K_旅行皮箱.png,旅行皮箱,场景发布包,待审
+set:SET06,set-06-a,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/A_引航灯与黑船.png,引航灯与黑船,场景发布包,待审
+set:SET06,set-06-b,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/B_空海.png,空海,场景发布包,待审
+set:SET06,set-06-c,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/C_上下栈桥.png,上下栈桥,场景发布包,待审
+set:SET06,set-06-d,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/D_接艇与缆桩.png,接艇与缆桩,场景发布包,待审
+set:SET06,set-06-e,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/E_黑檀箱落桥.png,黑檀箱落桥,场景发布包,待审
+set:SET06,set-06-f,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/F_验封开缝.png,验封开缝,场景发布包,待审
+set:SET06,set-06-g,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/G_白漆船名.png,白漆船名,场景发布包,待审
+set:SET06,set-06-h,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/H_防波堤与灯塔.png,防波堤与灯塔,场景发布包,待审
+set:SET06,set-06-i,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/I_开盖见棺.png,开盖见棺,场景发布包,待审
+set:SET06,set-06-j,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/J_船头抓环.png,船头抓环,场景发布包,待审
+set:SET06,set-06-k,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/K_残缺的银莲.png,残缺的银莲,场景发布包,待审
+set:SET06,set-06-l,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/L_远洋蒸汽船.png,远洋蒸汽船,场景发布包,待审
+set:SET06,set-06-m,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/M_叠板木艇.png,叠板木艇,场景发布包,待审
+set:SET06,set-06-n,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/N_黑檀货箱.png,黑檀货箱,场景发布包,待审
+set:SET06,set-06-o,one,GitHub发布/解压-SET01-16/场景组/06_汉堡港与栈桥/O_嵌银莲纹内棺.png,嵌银莲纹内棺,场景发布包,待审
+set:SET07,set-07-01,one,渲染/SET07__A_完整_·_卸车__机位_庭院.png,A 完整 · 卸车　庭院机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET07,set-07-02,one,渲染/SET07__B_落闩__机位_庭院.png,B 落闩　庭院机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET07,set-07-03,one,渲染/SET07__C_石板掀起__机位_庭院.png,C 石板掀起　庭院机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET07,set-07-04,one,渲染/SET07__D_断墙积水__机位_庭院.png,D 断墙积水　庭院机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET07,set-07-05,one,渲染/SET07__E_黎明前__机位_庭院.png,E 黎明前　庭院机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET07,set-07-06,one,渲染/SET07__A_完整_·_卸车__机位_门廊正面.png,A 完整 · 卸车　门廊正面机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET07,set-07-07,one,渲染/SET07__D_断墙积水__机位_门廊正面.png,D 断墙积水　门廊正面机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET07,set-07-08,one,渲染/SET07__A_完整_·_卸车__机位_铁门.png,A 完整 · 卸车　铁门机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET07,set-07-09,one,渲染/SET07__B_落闩__机位_铁门.png,B 落闩　铁门机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET08,set-08-01,one,渲染/SET08__A_实验__机位_木梯下端.png,A 实验　木梯下端机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET08,set-08-02,one,渲染/SET08__B_铁盘落地__机位_木梯下端.png,B 铁盘落地　木梯下端机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET08,set-08-03,one,渲染/SET08__C_灯倒阶裂__机位_木梯下端.png,C 灯倒阶裂　木梯下端机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET08,set-08-04,one,渲染/SET08__D_桶破__机位_木梯下端.png,D 桶破　木梯下端机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET08,set-08-05,one,渲染/SET08__E_落闩__机位_木梯下端.png,E 落闩　木梯下端机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET08,set-08-06,one,渲染/SET08__F_坍塌__机位_木梯下端.png,F 坍塌　木梯下端机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET08,set-08-07,one,渲染/SET08__A_实验__机位_木梯.png,A 实验　木梯机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET08,set-08-08,one,渲染/SET08__E_落闩__机位_木梯.png,E 落闩　木梯机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET08,set-08-09,one,渲染/SET08__B_铁盘落地__机位_梁下铁盘.png,B 铁盘落地　梁下铁盘机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET08,set-08-10,one,渲染/SET08__E_落闩__机位_门闩.png,E 落闩　门闩机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET09,set-09-01,one,渲染/SET09__A_窗前与门廊__机位_楼梯口.png,A 窗前与门廊　楼梯口机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET09,set-09-02,one,渲染/SET09__A_窗前与门廊__机位_窗前.png,A 窗前与门廊　窗前机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET09,set-09-03,one,渲染/SET09__A_窗前与门廊__机位_茶托.png,A 窗前与门廊　茶托机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET09,set-09-04,one,渲染/SET09__B_撤离__机位_茶托.png,B 撤离　茶托机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET10,set-10-01,one,渲染/SET10__A_车辙与积水__机位_弯道.png,A 车辙与积水　弯道机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET10,set-10-02,one,渲染/SET10__C_风壁与掀土__机位_弯道.png,C 风壁与掀土　弯道机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET10,set-10-03,one,渲染/SET10__A_车辙与积水__机位_炮车.png,A 车辙与积水　炮车机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET10,set-10-04,one,渲染/SET10__B_灯碎__机位_灯落地.png,B 灯碎　灯落地机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET10,set-10-05,one,渲染/SET10__C_风壁与掀土__机位_灯落地.png,C 风壁与掀土　灯落地机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET11,set-11-01,one,渲染/SET11__A_后车卸货__机位_车队.png,A 后车卸货　车队机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET11,set-11-02,one,渲染/SET11__B_撤离__机位_车队.png,B 撤离　车队机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET11,set-11-03,one,渲染/SET11__C_车厢破损__机位_车队.png,C 车厢破损　车队机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET11,set-11-04,one,渲染/SET11__A_后车卸货__机位_前座.png,A 后车卸货　前座机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET11,set-11-05,one,渲染/SET11__A_后车卸货__机位_车厢.png,A 后车卸货　车厢机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET12,set-12-01,one,渲染/SET12__A_伏击点与庭院__机位_贴地望庭院.png,A 伏击点与庭院　贴地望庭院机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET12,set-12-02,one,渲染/SET12__A_伏击点与庭院__机位_叶下.png,A 伏击点与庭院　叶下机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET13,set-13-01,one,渲染/SET13__A_山坡__机位_山坡.png,A 山坡　山坡机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET13,set-13-02,one,渲染/SET13__B_次日门前__机位_山坡.png,B 次日门前　山坡机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET13,set-13-03,one,渲染/SET13__B_次日门前__机位_门槛.png,B 次日门前　门槛机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET14,set-14-01,one,渲染/SET14__A_离岸__机位_回望岸灯.png,A 离岸　回望岸灯机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET15,set-15-01,one,渲染/SET15__A_舞厅内外__机位_楼梯看舞池.png,A 舞厅内外　楼梯看舞池机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET15,set-15-02,one,渲染/SET15__A_舞厅内外__机位_门外.png,A 舞厅内外　门外机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET16,set-16-01,one,渲染/SET16__A_一年后病房__机位_病床与窗.png,A 一年后病房　病床与窗机位,场景灰模，按工程机位用 Workbench 渲染,待审
+set:SET16,set-16-02,one,渲染/SET16__A_一年后病房__机位_窗枝.png,A 一年后病房　窗枝机位,场景灰模，按工程机位用 Workbench 渲染,待审
