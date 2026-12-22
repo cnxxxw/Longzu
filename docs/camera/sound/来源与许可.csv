@@ -1,6 +1,6 @@
-类别,名称,作者或做法,来源,许可,要不要署名,用在哪里
-对白,昂热（合成声音 B11）,"Qwen3-TTS-12Hz-1.7B-VoiceDesign 用文字设计，种子11；再用 Qwen3-TTS-12Hz-1.7B-Base 以这段合成声音为参考出每一句",https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign,模型 Apache-2.0,否,02-03、01-01
-对白,路明非（合成声音 A23）,"同上，种子23",https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base,模型 Apache-2.0,否,02-03、01-01
+﻿类别,名称,作者或做法,来源,许可,要不要署名,用在哪里
+对白,昂热（合成声音 B11）,Qwen3-TTS-12Hz-1.7B-VoiceDesign 用文字设计，种子11；再用 Qwen3-TTS-12Hz-1.7B-Base 以这段合成声音为参考出每一句,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign,模型 Apache-2.0，可商用,否,全部办公室场对白
+对白,路明非（合成声音 A23）,同上，种子23,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base,模型 Apache-2.0，可商用,否,全部办公室场对白
 环境,书房午后 A远底、B近纹,项目环境底声 v001，本地程序合成,https://github.com/cnxxxw/Longzu/releases/tag/camera-previs-v001,项目自制,否,02-03、01-01
 音乐,Long Note Two,Kevin MacLeod (incompetech.com)，取第5秒起一段，加淡入淡出并压低音量,https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100420,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/,要,只在02-03的SH100到SH130
 音效,Cup and Saucer 2.wav,bowlingballout,https://freesound.org/people/bowlingballout/sounds/568758/,CC0 1.0,否,杯子落碟，两场同一套
@@ -11,3 +11,19 @@
 音效,foley cloth rustle.wav,martian,https://freesound.org/people/martian/sounds/19291/,CC0 1.0,否,袖口和衣料
 音效,Creaking in Room 8.wav,Greg_Surr,https://freesound.org/people/Greg_Surr/sounds/590171/,CC0 1.0,否,椅子轻响
 音效,envelope opened.wav,vestibule-door,https://freesound.org/people/vestibule-door/sounds/669720/,CC0 1.0,否,拿信封、抽成绩单
+未使用,MiniMax Music3,有条件商用：界面显著标出模型名；年收入超2000万美元要书面授权；公开发布要说明是机器生成,https://huggingface.co/MiniMaxAI/MiniMax-Music3/blob/main/LICENSE,MiniMax-Music3 社区许可,要,没用，先不用
+未使用,YuE2,不能商用,https://huggingface.co/m-a-p/YuE2-3B,CC BY-NC 4.0,要,没用，不用
+未使用,MMAudio large_44k_v2,不能商用,https://huggingface.co/hkchengrex/MMAudio,CC BY-NC 4.0,要,没用，不进成片
+画面·停用建议,Qwen-Image-2.1（含 Turbo）,不能用于成片：只许研究或评估,https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE,Qwen Research License,—,人物多视图、道具图；要用 Apache 版重出
+画面,Qwen-Image-Edit 初版/2509/2511、Qwen-Image-2512,可商用,https://huggingface.co/Qwen/Qwen-Image-Edit-2511,Apache-2.0,否,图像编辑；2512 是 2.1 的替换
+画面,TRELLIS.2,可商用；官方流程附带的 RMBG-2.0、nvdiffrast、nvdiffrec 是非商用，不要用,https://huggingface.co/microsoft/TRELLIS.2-4B,MIT,否,人物三维
+画面,Pixal3D,可商用,https://huggingface.co/TencentARC/Pixal3D,MIT,否,人物三维（多视图出模型）
+画面,DINOv3,没有禁止商用；不得用于军事等用途,https://github.com/facebookresearch/dinov3/blob/main/LICENSE.md,DINOv3 License,否,TRELLIS.2 和 Pixal3D 读图用
+画面·参考,FLUX.3 Klein,有条件商用：年收入低于500万美元；发布前审查内容；法律要求时标明AI生成,https://huggingface.co/black-forest-labs/flux-3-image-klein/blob/main/LICENSE.md,FLUX Kommunity License,法律要求时标AI生成,气氛图，只当参考
+画面·准备试,RIFE,可商用,https://github.com/hzwer/Practical-RIFE,MIT,否,补帧
+画面·准备试,SeedVR2,可商用,https://huggingface.co/ByteDance-Seed/SeedVR2-7B,Apache-2.0,否,放大
+画面·准备试,FlashVSR,可商用,https://huggingface.co/JunhaoZhuang/FlashVSR-v1.1,Apache-2.0,否,放大
+画面·准备试,Wan 2.2 图生视频,可商用,https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B,Apache-2.0,否,图生视频
+未使用,LTX-2.5,有条件商用：年收入到1000万美元要买授权；不得去掉自带水印和生成标记,https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x,LTX-2.x 社区许可,保留自带标记,先不用
+未使用,MiniMax H3,美国、欧盟、英国、韩国不许使用，产出也不许；商用界面要标出模型名；年收入超2000万美元要书面授权,https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE,MiniMax H3 社区许可,要,不用
+字幕字体,思源黑体 SC Medium（Source Han Sans）,Adobe；能商用，能嵌进成片；只有转发字体文件时要附许可文本,https://github.com/adobe-fonts/source-han-sans/blob/release/LICENSE.txt,SIL OFL 1.1,否,全部烧录字幕和角标
