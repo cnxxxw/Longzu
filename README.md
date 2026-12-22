@@ -6,7 +6,7 @@
 
 ## 直接看
 
-[7分30秒灰模视频](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Previs-0730.mp4) · [镜头组发行附件](https://github.com/cnxxxw/Longzu/releases/tag/camera-previs-v001) · [接拍要求](docs/camera/制作要求.md) · [02-03彩色试片](docs/camera/02-03_彩色试片.md)
+[7分30秒灰模视频](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Previs-0730.mp4) · [镜头组发行附件](https://github.com/cnxxxw/Longzu/releases/tag/camera-previs-v001) · [接拍要求](docs/camera/制作要求.md) · [02-03彩色试片视频](docs/camera/preview/彩色/02-03.mp4) · [试片记录](docs/camera/02-03_彩色试片.md)
 
 查角色、服装、化妆和道具，下载仓库后打开 `docs/gallery/index.html`。点图看大图，也能从道具或场次反查人物和镜头。
 
