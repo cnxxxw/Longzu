@@ -145,6 +145,7 @@ function issues() {
 
 /* 详情 */
 const clip = sc => E.get("scene:" + sc).x.mp4 ? `../camera/preview/${sc}.mp4` : "";
+const clipNote = sc => (n => n ? n + "。" : "")(E.get("scene:" + sc).x.mn);
 const film = (src, t, note) => `<h4>灰模视频</h4><video controls preload="metadata" playsinline src="${src}${t}"></video><p class="mute">${note}　<a href="${src}${t}" target="_blank">单独打开</a></p>`;
 const shotBtn = (s, kind) => `<button type="button" class="sh${kind === "推定" || HIDDEN.has(kind) || kind === "相片" ? " g" : ""}" data-open="shot:${s.id}" title="${esc((kind ? KIND[kind] + "　" : "") + s.act)}">${s.id.slice(6)}${kind && kind !== "点名" && kind !== "对白" && kind !== "推定" ? " " + kind : ""}</button>`;
 function byScene(pairs) {
@@ -177,12 +178,12 @@ function body(e) {
     h += `<h4>用到的场次　${sc.length}</h4>${sc.map(s => row(E.get("scene:" + s.id))).join("")}`;
     h += group(e, sc.length > 1 || sc[0]?.sets.length > 1 ? "多布景场次按整场统计，未逐镜拆分。" : "");
   } else if (e.kind === "scene") {
-    h += `<p class="mute">第${+x.id.slice(0, 2)}章《${esc(x.ch)}》，${x.n}镜，${esc(x.st)}</p><p>${esc(x.chk)}</p><p class="mute">来源　docs/camera/47场灰模进度.csv 第${x.row}行</p>${clip(x.id) ? film(clip(x.id), "", "整场预览，无声，站位含推断，待审。") : ""}<p>布景　${x.sets.map(s => ref("set:" + s)).join("　")}</p>${group(e, "")}`;
+    h += `<p class="mute">第${+x.id.slice(0, 2)}章《${esc(x.ch)}》，${x.n}镜，${esc(x.st)}</p><p>${esc(x.chk)}</p><p class="mute">来源　docs/camera/47场灰模进度.csv 第${x.row}行</p>${clip(x.id) ? film(clip(x.id), "", "整场预览，无声，站位含推断，待审。" + clipNote(x.id)) : ""}<p>布景　${x.sets.map(s => ref("set:" + s)).join("　")}</p>${group(e, "")}`;
     h += `<h4>镜头　${x.n}</h4>${D.shots.filter(s => s.sc === x.id).map(s => row(E.get("shot:" + s.id))).join("")}`;
   } else {
     h += `<p>${esc(x.chk)}</p><dl><dt>场次</dt><dd>${ref("scene:" + x.sc)} ${esc(E.get("scene:" + x.sc).title)}</dd><dt>布景</dt><dd>${x.sets.map(s => ref("set:" + s)).join("　")}</dd><dt>入点</dt><dd>${x.tc}，${x.len}帧</dd><dt>镜头</dt><dd>${esc([x.size, x.lens && x.lens + "mm", x.move].filter(Boolean).join("，"))}</dd><dt>进度</dt><dd>${esc(x.st)}</dd><dt>线稿</dt><dd>${esc(x.board)}</dd><dt>来源</dt><dd>docs/camera/751镜接续表.csv 第${x.row}行</dd></dl>`;
     h += `<h4>人物</h4>${x.cast.map(c => whoRow(c[0], KIND[c[1]] + (c[2] ? "。" + c[2] : ""))).join("") || '<p class="todo">待补，镜头表没有写是谁</p>'}`;
-    if (clip(x.sc)) h += film(clip(x.sc), `#t=${((x.at + .5) / 24).toFixed(2)},${((x.at + x.len) / 24).toFixed(2)}`, "从本镜起播，无声，待审。");
+    if (clip(x.sc)) h += film(clip(x.sc), `#t=${((x.at + .5) / 24).toFixed(2)},${((x.at + x.len) / 24).toFixed(2)}`, "从本镜起播，无声，待审。" + clipNote(x.sc));
     if (x.sp) h += `<p class="mute">对白表记说话人　${esc(x.sp[0].replace(/;/g, "、"))}（逐镜设计_v001.csv 第${x.sp[1]}行）</p>`;
     h += `<h4>道具</h4>${x.props.length ? `<p>${x.props.map(p => ref("prop:" + p)).join("　")}</p>` : '<p class="mute">镜头表没有写到已登记的道具</p>'}`;
   }

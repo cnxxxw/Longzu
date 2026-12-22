@@ -15,6 +15,7 @@ ROOT = HERE.parents[1]
 SRC, CAM = HERE / "source", ROOT / "docs/camera"
 # 证据由强到弱。后三种表示人不在画面里或只在相片里。
 KINDS = ["排戏表", "指定", "点名", "对白", "推定", "相片", "画外", "提及"]
+HEAD_NOTE = "主要人物的头没有按设定转动，待换人时重渲"    # 进度表写了这句，播放处也提示
 NEGATIVE = ("原画未见", "未见明确")
 
 
@@ -149,6 +150,8 @@ def build():
     for s in scenes:    # 单场灰模预览，有文件才给入口
         if (CAM / "preview" / (s["id"] + ".mp4")).exists():
             s["mp4"] = 1
+            if HEAD_NOTE in s["chk"]:
+                s["mn"] = HEAD_NOTE
     if any(int(r["镜数"]) != len(by_scene[r["场号"]]) for r in progress):
         raise ValueError("47场灰模进度与镜头表镜数不一致")
 
