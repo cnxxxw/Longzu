@@ -1,0 +1,13 @@
+类别,名称,作者或做法,来源,许可,要不要署名,用在哪里
+对白,昂热（合成声音 B11）,"Qwen3-TTS-12Hz-1.7B-VoiceDesign 用文字设计，种子11；再用 Qwen3-TTS-12Hz-1.7B-Base 以这段合成声音为参考出每一句",https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign,模型 Apache-2.0,否,02-03、01-01
+对白,路明非（合成声音 A23）,"同上，种子23",https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base,模型 Apache-2.0,否,02-03、01-01
+环境,书房午后 A远底、B近纹,项目环境底声 v001，本地程序合成,https://github.com/cnxxxw/Longzu/releases/tag/camera-previs-v001,项目自制,否,02-03、01-01
+音乐,Long Note Two,Kevin MacLeod (incompetech.com)，取第5秒起一段，加淡入淡出并压低音量,https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100420,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/,要,只在02-03的SH100到SH130
+音效,Cup and Saucer 2.wav,bowlingballout,https://freesound.org/people/bowlingballout/sounds/568758/,CC0 1.0,否,杯子落碟，两场同一套
+音效,cup on sauce.WAV,samplecat,https://freesound.org/people/samplecat/sounds/11580/,CC0 1.0,否,杯碟挪到位
+音效,Tea cup set down 2.mp3,TheHiraHira,https://freesound.org/people/TheHiraHira/sounds/460241/,CC0 1.0,否,端杯离碟、提起奶盅
+音效,Tea pot set down.mp3,TheHiraHira,https://freesound.org/people/TheHiraHira/sounds/460243/,CC0 1.0,否,壶放下和提起、奶盅放下
+音效,Pouring Earl Grey Tea.mp3,Honokuropanda,https://freesound.org/people/Honokuropanda/sounds/685933/,CC0 1.0,否,倒茶
+音效,foley cloth rustle.wav,martian,https://freesound.org/people/martian/sounds/19291/,CC0 1.0,否,袖口和衣料
+音效,Creaking in Room 8.wav,Greg_Surr,https://freesound.org/people/Greg_Surr/sounds/590171/,CC0 1.0,否,椅子轻响
+音效,envelope opened.wav,vestibule-door,https://freesound.org/people/vestibule-door/sounds/669720/,CC0 1.0,否,拿信封、抽成绩单

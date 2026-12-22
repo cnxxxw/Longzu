@@ -22,6 +22,7 @@ __pycache__/
 *.mov
 *.mp4
 !docs/camera/preview/*.mp4
+!docs/camera/sound/*.mp4
 *.wav
 *.mp3
 *.m4a
