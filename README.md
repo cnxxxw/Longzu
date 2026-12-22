@@ -6,6 +6,8 @@
 
 ## 直接看
 
+[7分30秒灰模视频](https://github.com/cnxxxw/Longzu/releases/download/camera-previs-v001/Longzu-Previs-0730.mp4) · [镜头组发行附件](https://github.com/cnxxxw/Longzu/releases/tag/camera-previs-v001) · [接拍要求](docs/camera/制作要求.md)
+
 下载仓库后，用浏览器打开 `examples/film/index.html`，无需联网。点场号进入逐镜，点镜号看相机和视点。声音页保留原计划和预演估算。GitHub 文件页仅显示源码，可下载单个 HTML 后打开。
 
 | 范围 | 场 | 镜 | 计划 | 灰模与机位顺接 |
